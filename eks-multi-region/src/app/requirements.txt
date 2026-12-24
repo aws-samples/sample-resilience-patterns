@@ -15,8 +15,8 @@ scramp==1.5.0
 
 # boto3/botocore pinned together. boto3 1.43.78 requires botocore >=1.43.78,<1.44.0, so
 # pinning both to the same version is consistent rather than over-constrained.
-boto3==1.44.23
-botocore==1.44.23
+boto3==1.45.5
+botocore==1.45.5
 
 # Pinned EXPLICITLY after an incident, not for tidiness: the attempt-10 image shipped
 # WITHOUT urllib3 even though botocore requires it unconditionally — the pods crashed
@@ -24,4 +24,4 @@ botocore==1.44.23
 # dependency direct; the Dockerfile's import smoke test is the enforcement.
 # 2.8.0 satisfies botocore's constraint (>=1.25.4, !=2.2.0, <3) and fixes CVE-2026-97687,
 # CVE-2026-97688 and CVE-2026-97689, reported against 2.7.0.
-urllib3==2.8.0
+urllib3==2.8.1
