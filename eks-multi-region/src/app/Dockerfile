@@ -30,7 +30,7 @@
 #   crane digest index.docker.io/library/python:3.12-slim
 # Resolved 2026-10-06; its linux/arm64 child is
 # sha256:16bf2b5c59a08523519d3c8589deca849285dee1d62a3653e124c3dba340f15e.
-FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
